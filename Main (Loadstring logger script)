@@ -1,39 +1,6 @@
--- [LoadstringLogger By ItsKittyyyGD, hi why you reading this?)] --
+-- [LoadstringLogger By ItsKittyyyGD, Discountinued for the bad people using it)] --
 
-
-local originalLoadstring = loadstring getgenv().LoadstringLogs = {}
-
-local function safeNotify(title, text, duration) local success, err = pcall(function() game.StarterGui:SetCore("SendNotification", { Title = title, Text = text, Duration = duration or 5 }) end) if not success then pcall(function() game.StarterGui:SetCore("SendNotification", { Title = "[Notification Error]", Text = tostring(err), Duration = 5 }) end) end end
-
-getgenv().loadstring = function(code, ...) table.insert(getgenv().LoadstringLogs, code) if setclipboard then pcall(function() setclipboard(code) end) end safeNotify("[Loadstring logger]", "A new loadstring has been logged.") updateLogs() return originalLoadstring(code, ...) end
-
-local ScreenGui = Instance.new("ScreenGui", game.CoreGui) ScreenGui.Name = "LoadstringLogger"
-
-local Frame = Instance.new("Frame") Frame.Size = UDim2.new(0, 400, 0, 300) Frame.Position = UDim2.new(0.5, -200, 0.5, -150) Frame.BackgroundColor3 = Color3.fromRGB(30, 30, 30) Frame.BorderSizePixel = 0 Frame.Active = true Frame.Draggable = true Frame.Parent = ScreenGui
-
-local Title = Instance.new("TextLabel", Frame) Title.Size = UDim2.new(1, 0, 0, 30) Title.BackgroundTransparency = 1 Title.Text = "Loadstring Logger" Title.Font = Enum.Font.SourceSansBold Title.TextSize = 20 Title.TextColor3 = Color3.new(1, 1, 1)
-
-local Credit = Instance.new("TextLabel", Frame) Credit.Size = UDim2.new(1, 0, 0, 20) Credit.Position = UDim2.new(0, 0, 1, -20) Credit.BackgroundTransparency = 1 Credit.Text = "By ItsKittyyyGD" Credit.Font = Enum.Font.SourceSans Credit.TextSize = 14 Credit.TextColor3 = Color3.fromRGB(180, 180, 180)
-
-local ScrollingFrame = Instance.new("ScrollingFrame", Frame) ScrollingFrame.Size = UDim2.new(1, 0, 1, -50) ScrollingFrame.Position = UDim2.new(0, 0, 0, 30) ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 0) ScrollingFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 20) ScrollingFrame.BorderSizePixel = 0 ScrollingFrame.ScrollBarThickness = 8
-
-local UIListLayout = Instance.new("UIListLayout", ScrollingFrame) UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
-
-function updateLogs() ScrollingFrame:ClearAllChildren() UIListLayout.Parent = ScrollingFrame
-
-for _, str in ipairs(getgenv().LoadstringLogs) do
-    local Label = Instance.new("TextLabel")
-    Label.Size = UDim2.new(1, -10, 0, 20)
-    Label.BackgroundTransparency = 1
-    Label.TextColor3 = Color3.new(1, 1, 1)
-    Label.Font = Enum.Font.Code
-    Label.TextSize = 14
-    Label.TextXAlignment = Enum.TextXAlignment.Left
-    Label.Text = str
-    Label.Parent = ScrollingFrame
-end
-
-task.wait()
-ScrollingFrame.CanvasSize = UDim2.new(0, 0, 0, UIListLayout.AbsoluteContentSize.Y)
-
-end
+print([
+-- Loadstring Logger Says: --
+DISCONTINUED SKID.
+])
